@@ -8,7 +8,7 @@ A repository for Ossetic morphological tagging (in classic and multi-task modes)
 
 ## Overview
 
-This repository provides models and code for morphological analysis (tagging and lemmatization) for Iron Ossetic. 
+This repository provides models and code for morphological analysis for Iron Ossetic. 
 
 | Resource | Description | Link |
 | :--- | :--- | :--- |
