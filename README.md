@@ -1,6 +1,6 @@
 # Ossetic Morphological Analysis
 
-Official repository for Ossetic morphological tagging (in classic and multi-task modes) and paradigm-based lemmatization using BERT fine-tuning.
+A repository for Ossetic morphological tagging (in classic and multi-task modes) using BERT fine-tuning. Related to [the paper](https://arxiv.org/abs/2607.04895).
 
 [![ArXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)](https://arxiv.org/abs/2607.04895)
 [![Tagger (Classic)](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Tagger-blue)](https://huggingface.co/ossetic-encoders/ossbert-morph) 
