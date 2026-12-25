@@ -57,14 +57,7 @@ python train.py \
     --hub_model_id user-name/model-name
 ```
 ### Inference
-For inference of a fine-tuned model on a single sentence pass 'text' argument:
-```bash
-python predict.py --text "Райсом нæм бацæуинæгтæ æрбацæудзысты."
-```
-For inference on a txt-file pass 'input_file' argument:
-```bash
-python predict.py --input_file data_sample.txt --output_file parsed_output.conllu
-```
+To be continued...
 
 ## Metrics
 Evaluation metrics obtained on Ossetic-COT test set:
