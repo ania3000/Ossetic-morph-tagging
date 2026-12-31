@@ -11,7 +11,8 @@ This repository provides models and code for morphological analysis for Iron Oss
 | **Pre-trained LM** | Google's multilingual BERT fine-tuned on Ossetic data. | [HuggingFace](https://huggingface.co/AlexeySorokin/ossbert-onc-unlab-from_multilingual-bs64-5epochs) |
 | **Tagger** | Fine-tuned model for POS and features prediction in classic mode. | [HuggingFace](https://huggingface.co/ossetic-encoders/ossbert-morph-v2) |
 | **Dataset** | Morphologically annotated dataset adhering to UD schema (5454 sentences). | [GitHub](https://github.com/ania3000/Ossetic-COT) |
-| **Paper** | Research paper describing methodology and experimental results. | [arXiv](https://arxiv.org/abs/2607.04895) |
+| **Paper** | Research paper describing methodology and experimental results. | [arXiv](https://arxiv.org/abs/2607.04895) and /Ossetic-morph-tagging-paper.pdf|
+| **Slides**| Slides from the conference "Dialogue" | /Ossetic-morph-tagging-slides.pdf |
 
 ### Demo HF Spaces
 
